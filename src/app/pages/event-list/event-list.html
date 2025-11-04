@@ -1,0 +1,13 @@
+<h2>Event List</h2>
+@for (item of events(); track $index) {
+  <article>
+    <a [routerLink]="['/event',item.id]">
+      {{item.name}} {{item.date}} {{item.category}}
+    </a>
+
+    <div class="actions">
+      <button (click)="editEvent(item)">Editar</button>
+      <button (click)="deleteEvent(item.id)">Eliminar</button>
+    </div>
+  </article>
+}

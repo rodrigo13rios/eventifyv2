@@ -1,0 +1,38 @@
+<h2>{{ isEditMode() ? 'Editar Evento' : 'Registrar Evento'}}</h2>
+
+<form [formGroup]="form" (ngSubmit)="saveEvent()">
+  <div>
+    <label >Name: </label>
+    <input type="text" formControlName="name">
+    @if (form.get('name')?.invalid && form.get('name')?.touched) {
+      <p class="error-msj">El usuario debe tener al menos 3 caracteres</p>
+    }
+  </div>
+  <div>
+    <label >Date: </label>
+    <input type="date" formControlName="date">
+  </div>
+  <div>
+    <label>Category: </label>
+    <select formControlName="category">
+      <option value="Deporte">Deporte</option>
+      <option value="Tecnologia">Tecnologia</option>
+      <option value="Arte">Arte</option>
+      <option value="Musica">Musica</option>
+    </select>
+  </div>
+  <div>
+    <label >description </label>
+    <input type="text" formControlName="description">
+  </div>
+
+  <div class="form-buttons">
+    <button type="submit" [disabled]="form.invalid">
+      {{ isEditMode() ? 'Actualizar' : 'Registrar'}}
+    </button>
+
+    @if (isEditMode()) {
+      <button type="button" (click)="cancelEdit()">Cancelar</button>
+    }
+  </div>
+</form>

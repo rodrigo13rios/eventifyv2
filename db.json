@@ -1,0 +1,43 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "name": "Conferencia Anual de prueba de Tecnología",
+      "date": "2025-11-15",
+      "category": "Tecnología",
+      "description": "El evento de prueba más grande del año sobre las últimas tendencias en desarrollo de software."
+    },
+    {
+      "id": "8d93",
+      "name": "saas",
+      "date": "2025-11-18",
+      "category": "Deporte",
+      "description": "asasasasasasasasas"
+    },
+    {
+      "id": "fb32",
+      "name": "prueba condicion",
+      "date": "2025-12-06",
+      "category": "Musica",
+      "description": "ewertyuio"
+    }
+  ],
+  "categories": [
+    {
+      "id": "tecnologia",
+      "name": "Tecnología"
+    },
+    {
+      "id": "musica",
+      "name": "Música"
+    },
+    {
+      "id": "arte",
+      "name": "Arte y Cultura"
+    },
+    {
+      "id": "deportes",
+      "name": "Deportes"
+    }
+  ]
+}
